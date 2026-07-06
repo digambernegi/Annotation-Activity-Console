@@ -1,9 +1,12 @@
 # Run
 
-1. Enter `npm install` at root level
-2. Go inside moc-server folder & enter `npm run mock`
+1. Run `npm install` at root level
+2. Go inside moc-server folder & run `npm install` then `npm run mock`
 3. Run frontend with `npm run dev`
 4. Passes tests `npm test -- --runInBand`
+
+## GitHub deployed Link
+If accessing deployed url from github please run mock-server first under app/ `npm run mock`
 
 ## Notes
 
